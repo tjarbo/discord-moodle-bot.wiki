@@ -1,9 +1,3 @@
-Willkommen im Wiki-Bereich des Fancy Moodle Discord Bots 🎉
-Hier findest du alle Anleitungen wie du deinen eigenen Bot zum Laufen bekommen kannst. 
-
-> :warning:
-> Es gibt **nicht den einen globalen** FMDB, sondern jede Gemeinschaft muss sich ihren eigenen einrichten
-
 ## 🍳 Allgemeine Vorbereitung
 
 Bevor du deinen Bot zum Laufen bringen kannst musst du einige Vorbereitungen treffen, wie einen Discord-Bot erstellen und dir einen Moodle Zugang erstellen.
