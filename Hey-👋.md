@@ -19,7 +19,7 @@ Hierfür benötigst du einen bestehenden Moodle-Account (es kann dein eigener se
 ## ⛴️ Erstellen einer eigenen Instanz mit Hilfe von Docker
 
 > :warning: 
-> Eventuell musst du die nächsten Schritte als Admin ausführen (`sudo`) - abhängig von deinem Konfiguration!
+> Eventuell musst du die nächsten Schritte als Admin ausführen (`sudo`) - abhängig von deiner Konfiguration!
 
 Solltest du schon eine mongoDB Instanz haben, kannst du die Schritte 1. und 2. überspringen. Passe in Schritt 3. entsprechend die Variable `MONGO_HOST` an.
 
