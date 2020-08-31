@@ -2,7 +2,7 @@ Willkommen im Wiki-Bereich des Fancy Moodle Discord Bots 🎉
 Hier findest du alle Anleitungen wie du deinen eigenen Bot zum Laufen bekommen kannst. 
 
 > :warning:
-> Es gibt **nicht den einen globalen** FMDB, sondern jede Gemeinschaft muss sich ihren eigenen einrichten
+> Es gibt **nicht den einen globalen** FMDB, jede Gemeinschaft muss sich ihren eigenen einrichten.
 
 ### Inhaltsverzeichnis
 
