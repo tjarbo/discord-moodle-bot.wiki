@@ -1,6 +1,6 @@
 ## 🍳 Allgemeine Vorbereitung
 
-Bevor du deinen Bot zum Laufen bringen kannst musst du einige Vorbereitungen treffen und dir einen Discord-Bot sowie den Moodle Zugang erstellen.
+Bevor du deinen Bot zum Laufen bringen kannst musst du dir zuerst einen Discord-Bot sowie den Moodle Zugang erstellen.
 
 ### 🤖 Discord-Bot erstellen
 
