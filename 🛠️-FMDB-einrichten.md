@@ -33,7 +33,7 @@ docker run -d --net fmdb-network --name mongo mongo:latest
 
 #### 3. `.env` Datei erstellen
 
-In der `.env` Datei werden alle deine Einstellungen gespeichert. Erstelle eine neue Datei mit dem Name `.env` auf deinem System und passe die Werte an. Was welche Einstellungen bewirken findest du [hier](https://github.com/tjarbo/discord-moodle-bot/wiki/.env-%F0%9F%97%83%EF%B8%8F). Wäre zu viel für diese Seite gewesen :sweat_smile:. Verwende hier die Werte aus der *allgemeinen Vorbereitung*.
+In der `.env` Datei werden alle deine Einstellungen gespeichert. Erstelle eine neue Datei mit dem Name `.env` auf deinem System und passe die Werte an. Was welche Einstellungen bewirken findest du [hier](https://github.com/tjarbo/discord-moodle-bot/wiki/%F0%9F%97%83%EF%B8%8F-.env). Wäre zu viel für diese Seite gewesen :sweat_smile:. Verwende hier die Werte aus der *allgemeinen Vorbereitung*.
 
 #### 4. FMDB Container starten
 
