@@ -27,6 +27,7 @@ docker network create fmdb-network
 #### 2. mongoDB Container erstellen
 
 Nutze folgenden Befehl, um deinen mongoDB Container zu starten:
+> :warning: Solltest du an dieser Stelle den Namen des Containers ändern (`--name`) muss eventuell der `MONGO_HOST` in `.env` angepasst werden
 ```bash
 docker run -d --net fmdb-network --name mongo mongo:latest
 ```
