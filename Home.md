@@ -7,13 +7,3 @@
 Hey 👋 and welcome to the wiki of the FMDB. Here you can find more information about the project, how to set it up or our FAQ. If you have any question, feel free to ask the community via the [Discussion](https://github.com/tjarbo/discord-moodle-bot/discussions) tab. Note that this project was original written in the german language, but we are actually translating the project step by step. 
 
 > ⚠️ Unlike other discord bots, there is no **one and only FMDB** out there. Every community has to setup their bot for their needs.
-
-### Table of content
-
-- [Setup your own bot](Setup-your-own-bot.md)
-    - with node and monogoDB
-    - with docker (recommened)
-- Development
-    - [What is inside .env?](What-is-inside-.env?.md)
-
-

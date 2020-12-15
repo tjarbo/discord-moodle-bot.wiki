@@ -1,8 +1,10 @@
-- [Setup your own bot](Setup-your-own-bot.md)
-    - with node and monogoDB
-    - with docker (recommened)
-- Development
-    - [What is inside .env?](https://github.com/tjarbo/discord-moodle-bot/wiki/What-is-inside-.env%3F)
+## Table of content
+[Setup your own bot](Setup-your-own-bot.md)
+- ~with node and monogoDB~
+- [with docker](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-with-docker) (recommened)
+
+Development
+- [What is inside .env?](https://github.com/tjarbo/discord-moodle-bot/wiki/What-is-inside-.env%3F)
 
 
 --- 
