@@ -4,6 +4,8 @@
     <h1>Fancy-Moodle-Discord-Bot </h1>
 </div>
 
-Hey 👋 and welcome to the wiki of the FMDB. Here you can find more information about the project, how to set it up or our FAQ. If you have any question, feel free to ask the community via the [Discussion](https://github.com/tjarbo/discord-moodle-bot/discussions) tab. Note that this project was original written in the german language, but we are actually translating the project step by step. 
+Hey 👋 and welcome to the wiki of the FMDB. Here you can find more information about the project, how to set it up or our FAQ. If you have any question, feel free to ask the community via the [Discussion](https://github.com/tjarbo/discord-moodle-bot/discussions) tab. 
+
+> This wiki was originally written in German. At the moment we are translating it step by step into English 🇩🇪🔜🇺🇸🇬🇧
 
 > ⚠️ Unlike other discord bots, there is no **one and only FMDB** out there. Every community has to setup their bot for their needs.

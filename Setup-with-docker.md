@@ -1,5 +1,5 @@
 
-## ⛴️ Erstellen einer eigenen Instanz mit Hilfe von Docker
+## ⛴️ Start your own bot with Docker!
 
 > ⚠️ maybe you need the following commands as `sudo`!
 
