@@ -27,4 +27,4 @@ This file contains the initial and background configuration of your FMDB. Create
 
 ### ⏭️ What next ?
 
-Now there are two ways how you can start you own bot. There recommend way is [Docker](#) 🐳 or you can run the bot [by source code](#).
+Now there are two ways how you can start you own bot. There recommend way is [Docker](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-with-docker) 🐳 or you can run the bot [by source code](#).

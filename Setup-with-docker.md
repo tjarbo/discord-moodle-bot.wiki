@@ -1,9 +1,9 @@
 
 ## ⛴️ Start your own bot with Docker!
 
-> ⚠️ maybe you need the following commands as `sudo`!
+> ⚠️ maybe you need to run the following commands as `sudo`!
 
-This article helps you to start your fmdb with docker. This is cool, because you only have to install one software ... Docker 🐳🎉. Make sure that you have followed the steps [here](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-your-own-bot) 
+This article helps you to start your fmdb with docker. This is cool, because you only have to install one software ... Docker 🐳🎉. Make sure that you have followed the steps [here](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-your-own-bot).
 
 If you already have a mongoDB, skip step 1 and 2 and update the environment variable `MONGO_HOST` accordingly. 
 
