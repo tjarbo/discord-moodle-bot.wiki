@@ -3,9 +3,9 @@
 
 > ⚠️ This article is actually WORK IN PROGRESS! See #82
 
-This article helps you to run your own fmdb on Heroku and MongoDB Atlas. Both products are useful as they are part of [Github's eduction pack.](https://education.github.com/pack/) 🎉 So if you are a student or a pupil make sure, you checked it out! Because than you can run one **Hobby Dyno** for free, what **is necessary for this use case.**
+This article helps you to run your own fmdb on Heroku and MongoDB Atlas. Both products are useful as they are part of [GitHub's education pack.](https://education.github.com/pack/) 🎉 So if you are a student or a pupil make sure, you checked it out! Because then you can run one **Hobby Dyno** for free, what **is necessary for this use case.**
 
-Before you start, follow the steps described here  [here](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-your-own-bot).
+Before you start, follow the steps described [here](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-your-own-bot).
 
 ### Preparation
 
@@ -15,7 +15,7 @@ You need
 
 ### 1. Setup you MongoDB
 
-As this is a little bit more complex, please follow the steps (parts) 1 to 4 of the official ["Get Started with Atlas"](https://docs.atlas.mongodb.com/getting-started) article. After you completed 1 to 4, came back here and continue your setup.
+As this is a bit more complex, please follow the steps (parts) 1 to 4 of the official ["Get Started with Atlas"](https://docs.atlas.mongodb.com/getting-started) article. After you completed 1 to 4, came back here and continue your setup.
 
 Please note for the single steps:
 * *Part 1:* nothing :)
