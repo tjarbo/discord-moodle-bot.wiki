@@ -5,7 +5,7 @@
 
 This article helps you to start your fmdb with docker. This is cool, because you only have to install one software ... Docker 🐳🎉. Make sure that you have followed the steps [here](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-your-own-bot).
 
-If you already have a mongoDB, skip step 1 and 2 and update the environment variable `MONGO_HOST` accordingly. 
+If you already have a MongoDB, skip step 1 and 2 and update the environment variable `MONGO_HOST` accordingly. 
 
 ### Preparation
 
@@ -16,14 +16,14 @@ You need
 
 ### 1. Create a new Network
 
-Create a new docker network, to connect the FMDB with mongoDB:
+Create a new docker network, to connect the FMDB with MongoDB:
 ```bash
 docker network create fmdb-network
 ```
 
-### 2. Start mongoDB container
+### 2. Start MongoDB container
 
-Start the mongoDB container with the following command. Update your `MONGO_HOST` with the name defined by `--name` if necessary.
+Start the MongoDB container with the following command. Update your `MONGO_HOST` with the name defined by `--name` if necessary.
 ```bash
 docker run -d --net fmdb-network --name mongo mongo:latest
 ```
@@ -39,7 +39,7 @@ docker run -d --env-file /path/to/.env -v /path/to/logs:/usr/src/app/log --net f
 
 ### 4. Add SSL on public server
 
-If you are running the fmdb on an public available sever, it's recommended to setup a HTTPS-Connection. We recommend the [Secure Web Application Gateway](https://github.com/linuxserver/docker-swag) by [LinuxServer.io](https://www.linuxserver.io/), but we are unable to provide any help in this case! 
+If you are running the fmdb on a public available sever, it's recommended to set up a HTTPS-Connection. We recommend the [Secure Web Application Gateway](https://github.com/linuxserver/docker-swag) by [LinuxServer.io](https://www.linuxserver.io/), but we are unable to provide any help in this case! 
 
 ### ✅ Yeah! 
 
