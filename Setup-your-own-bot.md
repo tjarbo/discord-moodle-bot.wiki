@@ -19,7 +19,7 @@ We created an online tool, to make it as simple as possible for you: Open [fmdb.
 > Right now, SSO is not official supported ☹️ We need to figure out how to implement this authentication method. Lernraum Berlin ? -> Click [here](https://github.com/tjarbo/discord-moodle-bot/issues/83#issuecomment-757985921)
 ### ㊙️ Setup your environment variables
 
-This file contains the initial and background configuration of your FMDB. Create a new file `.env` on your system and copy and paste the template from [this page](#). There you can also find a description about each variable. Make sure that:
+This file contains the initial and background configuration of your FMDB. Create a new file `.env` on your system and copy and paste the template from [this page](https://github.com/tjarbo/discord-moodle-bot/wiki/What-is-inside-.env%3F). There you can also find a description about each variable. Make sure that:
 
 - You have entered the Discord token you saved from the first step.
 - You have entered the Moodle values from the last step.
