@@ -1,14 +1,27 @@
-Hier findest du eine Übersicht über alle Einstellungen und Werte in der `.env` Datei.
+## 🎭 Template 
 
-## Vorlage :performing_arts:
-
+**Only requiered variables**
 ```bash
 ADMIN_ID=00000...000
 ADMIN_NAME=username#00000
 DISCORD_CHANNEL=00000...000
 DISCORD_TOKEN=XXXXXX....XXX
 JWT_SECRET=ChooseTheSecretWisely
-JWT_EXPIRESIN=1h
+MONGO_HOST=mongodb://mongo:27017/fmdb
+MOODLE_BASE_URL=https://moodle.example.com/
+MOODLE_TOKEN=XXXXXXXXXXXXXXXXX
+MOODLE_USERID=00000
+```
+
+
+**All available variables**
+```bash
+ADMIN_ID=00000...000
+ADMIN_NAME=username#00000
+DISCORD_CHANNEL=00000...000
+DISCORD_TOKEN=XXXXXX....XXX
+JWT_SECRET=ChooseTheSecretWisely
+JWT_EXPIRESIN=10m
 MONGO_HOST=mongodb://mongo:27017/fmdb
 MONGOOSE_DEBUG=false
 MOODLE_BASE_URL=https://moodle.example.com/
@@ -18,73 +31,114 @@ MOODLE_TOKEN=XXXXXXXXXXXXXXXXX
 MOODLE_USE_COURSE_SHORTNAME=true
 MOODLE_USERID=00000
 NODE_ENV=production
-SERVER_PORT=4040
+PORT=4040
 ```
 
-### Erklärung :nerd_face: 
+## 🤓 Description
+Here you can finde a detailed description of available environment variables. Variables marked with 🔴 *are required* !
+#### 🔴 ADMIN_ID
+Discord-Id of the initial administrator. More can be added later via web interface. To get the id, activate the "Developer Mode" in Discord. More information can you find [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
 
-#### ADMIN_ID
+* **Requirements:** Type of number. 
+* **Example:** `912309123909091230992`
 
-Dies ist die DISCORD-ID des "initialen" Administrators (weitere können anschließend über das Web Interface hinzugefügt werden). Aktiviere dafür den "Developer Modus" in Discord. Alles notwendige dafür findest du [hier](https://support.discord.com/hc/de/articles/206346498-Wie-finde-ich-meine-Server-ID-)
+#### 🔴 ADMIN_NAME
+Username of the initial administrator in form of `username#0000`. More can be added later via web interface.
 
-#### ADMIN_NAME
+* **Requirements:** Type of string; Needs to match `/^[\w\s]{2,32}#\d{4}$/`
+* **Example:** `user name#1234`
 
-Dies ist der "klassische" Username des Administrators. Also irgendwas der Form von "username#00000"
+#### 🔴 DISCORD_CHANNEL
+Id of the channel in discord, where all notification should be published. To get the id, activate the "Developer Mode" in Discord. More information can you find [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
 
-#### DISCORD_CHANNEL
+* **Requirements:** Type of number
+* **Example:** `912309123909091230992`
 
-Id des Channels, in welchen der FMDB die Benachrichtigungen schicken soll. Aktiviere dafür den "Developer Modus" in Discord. Alles notwendige dafür findest du [hier](https://support.discord.com/hc/de/articles/206346498-Wie-finde-ich-meine-Server-ID-)
+#### 🔴 DISCORD_TOKEN
+Token you got from the Discord-Developer-Portal. Instructions, how you can create your own token, can you [here](https://github.com/tjarbo/discord-moodle-bot/wiki/Setup-your-own-bot#-create-a-new-discord-bot)
 
-#### DISCORD_TOKEN
+* **Requirements:** Type of string
+* **Example:** `123asdasd.asdk123m123bk123123.n23kn1n2k3nk123`
 
-Zugangstoken des FDMBs um sich auf Discord anzumelden. Wie du einen Token erstellen kannst, findest du [hier](https://github.com/tjarbo/discord-moodle-bot/wiki/%F0%9F%9B%A0%EF%B8%8F-FMDB-einrichten)
+#### 🔴 JWT_SECRET :warning: 
+Secret that is used to sign your authentication token. **Choose a very strong secret!** You do not have to save it, but **it must be strong!**
 
-#### JWT_SECRET :warning: 
-
-Unbedingt ändern und ein sicheres Geheimnis wählen! Dieses musst du dir nicht merken, deshalb ~darf~ muss es kompliziert und lange sein.
+* **Requirements:** Type of string;
+* **Example:** `ks454DF)ad!sd084!`
 
 #### JWT_EXPIRESIN
+Defines, how long you will stay logged in at the web interface. `10m` is a good value.
 
-Gibt an, wie lange du auf dem Web Interface angemeldet bleibst. `10m` reicht eigentlich vollkommen aus.
+* **Requirements:** Type of string; unit at the end
+* **Default value:** `10m`
+* **Example:** `3h`
 
-#### MONGO_HOST
+#### 🔴 MONGO_HOST
+Path to your mongodb instance.
 
-Pfad zu der mongoDB Instanz an, mit der sich der FMDB verbinden soll. 
+* **Requirements:** Type of string
+* **Example:** `mongodb://mongo:27017/fmdb?ssl=true`
 
-#### MONGOOSE_DEBUG
 
-Aktiviert das Loggen von Datenbank-Operationen. Nur zum Entwickeln benötigt.
+#### MONGOOSE_DEBUG (only needed for development)
+Activates logging of mongodb queries. Only needed for development.
 
-#### MOODLE_BASE_URL
+* **Requirements:** Boolean (`true` or `false`)
+* **Default value:** `false`
+* **Example:** `false`
 
-URL der Moodle-Instanz.
+#### 🔴 MOODLE_BASE_URL
+The URL where the moodle instance is running. You can check and generate this variable on https://fmdb.tjarbo.me.
+
+* **Requirements:** Type of string and a valid RFC 3986 URI
+* **Example:** `https://moodle.myuniversity.edu`
 
 #### MOODLE_FETCH_INTERVAL
+Defines how often the FMDB looks for updates on the moodle instance. Intervall *in milliseconds*.
 
-Intervall in Millisekunden in welchem nach neuen Updates auf Moodle geschaut wird.
+* **Requirements:** Type of number
+* **Default value:** `900000`
+* **Example:** `1500000`
 
 #### MOODLE_REMINDER_TIME_LEFT
+If the remaining time of a submission is less than the specified time, a notification will be sent. Time *in seconds*.
 
-Zeit in Sekunden. Sollte die verbleibende Zeit einer Abgabe kleiner sein als die angegebene Zeit, wird eine Benachrichtigung verschickt.
+* **Requirements:** Type of number
+* **Default value:** `86400`
+* **Example:** `86400`
 
-#### MOODLE_TOKEN
 
-Zugangstoken, welchen du dir auf [fmdb.tjarbo.me](http://fmdb.tjarbo.me) generieren lassen kannst.
+#### 🔴 MOODLE_TOKEN
+Token to log in to the specified Moodle instance. You can maybe get this from your settings or from https://fmdb.tjarbo.me.
+
+* **Requirements:** Type of string
+* **Example:** `asdbasd123asdb123123jnj5234nbadjn12332`
 
 #### MOODLE_USE_COURSE_SHORTNAME
+Whether to use short- or fullname of the courses in the discord message.
 
-Verwende die Kursform oder den vollständigen Kursnamen in Discord Nachrichten (`true/false`).
+* **Requirements:** Boolean (`true` or `false`)
+* **Default value:** `true`
+* **Example:** `false`
 
-#### MOODLE_USERID
+#### 🔴 MOODLE_USERID
+Your user id on the specified Moodle instance. It is part of the URL if you open your Moodle-Profile. https://fmdb.tjarbo.me can help you with this.
 
-User Id auf Moodle, welche du dir auf [fmdb.tjarbo.me](http://fmdb.tjarbo.me) generieren lassen kannst.
+* **Requirements:** Type of number
+* **Example:** `12345`
 
 #### NODE_ENV
+Defines the environment, where the bot will be started.
 
-Gibt an, in welcher Umgebung der FMDB gestartet wird. 
+* **Requirements:** Only allowed values: `development`, `production`, `test`, `provision`
+* **Default value:** `production`
+* **Example:** `development`
 
-#### SERVER_PORT
+#### PORT
+Defines on which Port your sever listens.
 
-Gibt den Port an, auf dem die App lauscht. Solltest du gerade deinen eigenen Bot mithilfe von Docker einrichten, lasse diesen auf Port 4040.
+* **Requirements:** Needs to be a number
+* **Default value:** `4040`
+* **Example:** `8080`
 
 
