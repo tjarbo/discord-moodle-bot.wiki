@@ -1,4 +1,4 @@
-## 🎭 Template 
+## 🎭 Templates
 
 **Only requiered variables**
 ```bash
@@ -6,7 +6,7 @@ ADMIN_ID=00000...000
 ADMIN_NAME=username#00000
 DISCORD_CHANNEL=00000...000
 DISCORD_TOKEN=XXXXXX....XXX
-JWT_SECRET=ChooseTheSecretWisely
+JWT_SECRET=
 MONGO_HOST=mongodb://mongo:27017/fmdb
 MOODLE_BASE_URL=https://moodle.example.com/
 MOODLE_TOKEN=XXXXXXXXXXXXXXXXX
@@ -20,7 +20,7 @@ ADMIN_ID=00000...000
 ADMIN_NAME=username#00000
 DISCORD_CHANNEL=00000...000
 DISCORD_TOKEN=XXXXXX....XXX
-JWT_SECRET=ChooseTheSecretWisely
+JWT_SECRET=
 JWT_EXPIRESIN=10m
 MONGO_HOST=mongodb://mongo:27017/fmdb
 MONGOOSE_DEBUG=false
