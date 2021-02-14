@@ -1,7 +1,4 @@
-
 ## 🚀 Start your own bot with Heroku and MongoDB Atlas!
-
-> ⚠️ This article is actually WORK IN PROGRESS! See #82
 
 This article helps you to run your own fmdb on Heroku and MongoDB Atlas. Both products are useful as they are part of [GitHub's education pack.](https://education.github.com/pack/) 🎉 So if you are a student or a pupil make sure, you checked it out! Because then you can run one **Hobby Dyno** for free, what **is necessary for this use case.**
 
@@ -72,5 +69,5 @@ Click here:
 
 You have successfully deployed your own fmdb to heroku! Within the *build log* you can find the url to access the admin panel.
 
-> ⚠️ When the fmdb freshly starts, the discord cache will be empty. Maybe as a spam bot protection, the bot is only able to send messages to users it already know. Send the bot a small "test" message to add your admin (discord) account to bots cache.  
+> ⚠️ When the fmdb freshly starts, the discord cache will be empty. Maybe as a spam bot protection, the bot is only able to send messages to users it already knows. Send the bot a small "test" message to add your admin (discord) account to bots cache.  
 
