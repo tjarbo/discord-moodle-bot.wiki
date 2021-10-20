@@ -6,4 +6,7 @@
 
 ---
 
-> ⚠️ The docs were moved to https://docs.tjarbo.me/moodle-notification-service/1.0.0/home! 
+<div align="center">
+<b>
+⚠️ The docs were moved to https://docs.tjarbo.me/moodle-notification-service/1.0.0/home! </b>
+</div>
